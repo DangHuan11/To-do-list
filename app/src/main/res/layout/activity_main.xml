@@ -11,7 +11,7 @@
         android:layout_width="match_parent"
         android:layout_height="56dp"
         android:background="#8ECAE6"
-        android:title="Ghi chú của tôi"
+        android:title="Ghi chú abc"
         android:titleTextColor="#FFFFFF"
         android:elevation="4dp" />
 
